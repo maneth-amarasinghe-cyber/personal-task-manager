@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Set up project structure and types",
+    "description": "Create folders, TypeScript types and service layer",
+    "category": "Setup",
+    "priority": "High",
+    "status": "Completed",
+    "dueDate": "2026-12-14",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "2",
+    "title": "Build layout, Navbar, Footer and routes",
+    "description": "Create main layout and core pages using React Router",
+    "category": "Routing",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "3",
+    "title": "Implement simulated login and protected routes",
+    "description": "Set up Zustand auth store, login form and route guards",
+    "category": "Authentication",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-12-16",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "4",
+    "title": "Implement task CRUD and form validation",
+    "description": "Add create, edit, delete confirmation and Zod validation",
+    "category": "CRUD",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-12-17",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "5",
+    "title": "Add search, filtering, sorting and status toggle",
+    "description": "Manage task state in Zustand and support filter/sort",
+    "category": "State",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-12-17",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "6",
+    "title": "Write unit and integration tests",
+    "description": "Add at least five passing Vitest and React Testing Library tests",
+    "category": "Testing",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-12-18",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "7",
+    "title": "Check responsive layout and accessibility",
+    "description": "Test 375px and 1280px views, ARIA, keyboard focus and Lighthouse",
+    "category": "Accessibility",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-12-19",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "8",
+    "title": "Deploy app to GitHub Pages",
+    "description": "Verify HashRouter navigation and base path on GitHub Pages",
+    "category": "Deployment",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-12-22",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "9",
+    "title": "Write README and AI usage declaration",
+    "description": "Include setup steps, features, screenshots, reflection and AI note",
+    "category": "Documentation",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-12-23",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "10",
+    "title": "Prepare Evidence PDF and reflection",
+    "description": "Add written explanations and captioned screenshots to PDF",
+    "category": "Evidence",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-12-24",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "11",
+    "title": "Revise code for viva questions",
+    "description": "Practice explaining state, auth, XSS, CRUD and service layer",
+    "category": "Viva Prep",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-12-28",
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "12",
+    "title": "Final check of submission files",
+    "description": "Verify submission.txt, README, PDF and clean ZIP structure",
+    "category": "Submission",
+    "priority": "Low",
+    "status": "Pending",
+    "dueDate": "2027-01-06",
+    "createdAt": "2026-12-15"
+  }
+]

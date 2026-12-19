@@ -1,5 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
 import { useAuthStore } from "../../store/authStore";
+import logoImg from "../../assets/logo.jpg";
 
 // Top navigation bar with branding, signed-in user name and logout action
 export function Navbar() {
@@ -16,19 +17,21 @@ export function Navbar() {
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
+        className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5 sm:px-6"
       >
         <Link
           to="/tasks"
-          className="flex items-center gap-2 text-lg font-semibold text-slate-900 transition hover:text-indigo-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+          className="group flex items-center gap-3 text-lg font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
         >
-          <span
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-sm font-bold text-white"
+          <img
+            src={logoImg}
+            alt=""
             aria-hidden="true"
-          >
-            PT
+            className="h-11 w-auto shrink-0 object-contain"
+          />
+          <span className="bg-gradient-to-r from-blue-700 via-indigo-600 to-amber-600 bg-clip-text text-xl font-bold tracking-tight text-transparent transition group-hover:from-blue-800 group-hover:to-orange-600">
+            Task Manager
           </span>
-          <span>Task Manager</span>
         </Link>
 
         {session ? (

@@ -1,19 +1,8 @@
 import { HashRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/layout/Layout";
 import { ProtectedRoute } from "./components/ProtectedRoute";
+import { LoginPage } from "./pages/LoginPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
-
-// Temporary placeholder until the LoginPage commit is added
-function LoginPlaceholder() {
-  return (
-    <div className="mx-auto max-w-md rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm">
-      <h1 className="text-xl font-semibold text-slate-900">Sign In</h1>
-      <p className="mt-2 text-sm text-slate-600">
-        Authentication screen is coming next.
-      </p>
-    </div>
-  );
-}
 
 // Temporary placeholder until the TasksPage commit is added
 function TasksPlaceholder() {
@@ -34,7 +23,7 @@ function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Navigate to="/tasks" replace />} />
-          <Route path="/login" element={<LoginPlaceholder />} />
+          <Route path="/login" element={<LoginPage />} />
           <Route
             path="/tasks"
             element={

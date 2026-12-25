@@ -1,4 +1,5 @@
 import type { NewTaskInput, Task } from "../types/task";
+import { getLocalTodayIsoDate } from "../utils/date";
 import { dataUrl, delay } from "./helpers";
 
 // Fetch initial tasks from public/data/tasks.json with a simulated delay
@@ -17,7 +18,7 @@ export async function fetchTasks(): Promise<Task[]> {
 export async function createTask(input: NewTaskInput): Promise<Task> {
   await delay(300);
 
-  const today = new Date().toISOString().split("T")[0];
+  const today = getLocalTodayIsoDate();
   const uniqueId =
     typeof crypto !== "undefined" && "randomUUID" in crypto
       ? crypto.randomUUID()
